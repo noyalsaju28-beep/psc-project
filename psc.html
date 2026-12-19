@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerala Public Service Commission</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="psc.css">
+    <script src="psc.js" defer></script>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-contact">
+                <span>For Enquiry: 0471-2546400 / 0471-2546401</span>
+                <span>kpsc@kerala.gov.in</span>
+            </div>
+            <div class="top-actions">
+                <button id="langToggle" class="lang-btn" type="button">English / Malayalam</button>
+                <input type="search" id="quickSearch" class="top-search" placeholder="Search...">
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="sticky-header" id="mainHeader">
+        <div class="container header-inner">
+            <a href="psc.html" class="brand">
+                <img src="./logo-kpsc.png" alt="Kerala Public Service Commission Logo" class="brand-logo-img">
+                
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="psc.html" class="active">HOME</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="downloads.html">DOWNLOADS</a>
+                <a href="recruitments.html">RECRUITMENTS</a>
+                <a href="results.html">RESULTS</a>
+                <a href="contact.html">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Section 1: Hero Notice Slider (Left) + 9 Quick Tiles (Right) -->
+    <section class="hero-band">
+        <div class="container hero-grid">
+            <!-- Left Notice Slider -->
+            <div class="notice-slider-box" aria-label="Malayalam Notice Slider">
+                <div class="notice-slider-track" id="noticeTrack">
+                    <div class="notice-slide">
+                        <img src="./ranked_list_extension.png" alt="Malayalam Ariyippu 1">
+                    </div>
+                    <div class="notice-slide">
+                        <img src="./dept-eligi-lmd-30-10-26.jpg" alt="Malayalam Ariyippu 2">
+                    </div>
+                    <div class="notice-slide">
+                        <img src="./hlw-kkvib-ldc-10-11-26.jpg" alt="Malayalam Ariyippu 3">
+                    </div>
+                </div>
+                <button type="button" class="notice-btn prev" id="noticePrev" aria-label="Previous Notice">&#10094;</button>
+                <button type="button" class="notice-btn next" id="noticeNext" aria-label="Next Notice">&#10095;</button>
+            </div>
+
+            <!-- Right 3x3 Tiles Grid -->
+            <div class="tiles-grid">
+                <a href="otr.html" class="tile tile-green">One Time Registration</a>
+                <a href="notifications.html" class="tile tile-blue">Notifications</a>
+                <a href="ranklist.html" class="tile tile-teal">Rank List</a>
+                <a href="examinations.html" class="tile tile-yellow">Examination / Interview</a>
+                <a href="howtoapply.html" class="tile tile-orange">How to Apply</a>
+                <a href="shortlist.html" class="tile tile-red">Short Lists</a>
+                <a href="status.html" class="tile tile-navy">Status of Post</a>
+                <a href="advice.html" class="tile tile-purple">Details of Advice</a>
+                <a href="moreservices.html" class="tile tile-slate">More Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Announcements, Latest Updates, Advice Today & Chairman -->
+    <section class="info-band">
+        <div class="container info-grid">
+            <!-- Left Announcement Box -->
+            <div class="announcement-card">
+                <div class="announcement-header">ANNOUNCEMENT</div>
+                <div class="announcement-body">
+                    <button type="button" class="ann-arrow" id="annPrev" aria-label="Previous Announcement">&lt;</button>
+                    <div class="announcement-content" id="announcementContent">
+                        <p class="announcement-title">
+                            Medical Certificate - Women Civil Excise Officer (Trainee) 2nd NCA - Muslim in Kerala Excise and Prohibition Department in Idukki District
+                        </p>
+                        <p class="announcement-link">FORM%20OF%20MEDICAL%20CERTIFICA</p>
+                    </div>
+                    <button type="button" class="ann-arrow" id="annNext" aria-label="Next Announcement">&gt;</button>
+                </div>
+            </div>
+
+            <!-- Middle Buttons Box -->
+            <div class="middle-actions">
+                <div class="action-row">
+                    <span class="action-label">Latest Updates</span>
+                    <button type="button" class="click-btn">Click Here</button>
+                </div>
+                <div class="action-row">
+                    <span class="action-label">Advice Today / Latest Advice</span>
+                    <button type="button" class="click-btn">Click Here</button>
+                </div>
+            </div>
+
+            <!-- Right Chairman Photo -->
+            <div class="chairman-box">
+                <img src="./chairman-j23-jwwkbf.jpg" alt="Chairman">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Bulletin Cards (Left) + 3-Box Sliding Carousel (Right) -->
+    <section class="bulletin-carousel-band">
+        <div class="container bulletin-carousel-grid">
+            <!-- Left 2 Bulletin Cards -->
+            <div class="bulletin-grid">
+                <a href="#" class="bulletin-card">
+                    <div class="bulletin-img">
+                        <img src="./icon-psc-2026-12-01.jpg" alt="E Version Of PSC Bulletin">
+                    </div>
+                    <div class="bulletin-caption">E Version Of PSC Bulletin</div>
+                </a>
+
+                <a href="#" class="bulletin-card">
+                    <div class="bulletin-img">
+                        <img src="./psc_bulletin_special_edition(1).jpg" alt="Special Edition Bulletin">
+                    </div>
+                    <div class="bulletin-caption">Special Edition Bulletin</div>
+                </a>
+            </div>
+
+            <!-- Right 3-Card Carousel Slider -->
+            <div class="right-carousel-box">
+                <div class="carousel-wrapper">
+                    <button type="button" class="carousel-arrow prev-arrow" id="cardPrevBtn" aria-label="Previous Cards">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+
+                    <div class="carousel-viewport" id="cardViewport">
+                        <div class="carousel-track" id="cardTrack">
+                            <a href="#" class="slide-card card-blue">
+                                <i class="fas fa-laptop-code"></i>
+                                <span>Answer key Online Exam</span>
+                            </a>
+
+                            <a href="#" class="slide-card card-orange">
+                                <i class="fas fa-th"></i>
+                                <span>Answer Key OMR Exams</span>
+                            </a>
+
+                            <a href="#" class="slide-card card-green">
+                                <i class="fas fa-gavel"></i>
+                                <span>Tender</span>
+                            </a>
+
+                            <a href="#" class="slide-card card-sky">
+                                <i class="fas fa-user-tie"></i>
+                                <span>RTI Officers</span>
+                            </a>
+
+                            <a href="#" class="slide-card card-crimson">
+                                <i class="fas fa-book-open"></i>
+                                <span>PSC Bulletin</span>
+                            </a>
+
+                            <a href="#" class="slide-card card-teal">
+                                <i class="fas fa-file-alt"></i>
+                                <span>Syllabus</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <button type="button" class="carousel-arrow next-arrow" id="cardNextBtn" aria-label="Next Cards">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <div class="carousel-dots" id="cardDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: MORE LINKS Grid -->
+    <section class="more-links-band">
+        <div class="container">
+            <h2 class="more-links-heading">MORE LINKS</h2>
+            <div class="more-links-grid">
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-building"></i>
+                    <span>District Offices</span>
+                </a>
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-id-card"></i>
+                    <span>OTR Instructions</span>
+                </a>
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-camera"></i>
+                    <span>Instruction Regarding Photo</span>
+                </a>
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-video"></i>
+                    <span>Online Examination Video</span>
+                </a>
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-balance-scale"></i>
+                    <span>Rules For Reservation</span>
+                </a>
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-user-times"></i>
+                    <span>Cancellation Of Advice</span>
+                </a>
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Time For Joining Duty</span>
+                </a>
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-globe"></i>
+                    <span>Related Websites</span>
+                </a>
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Reporting Vacancies</span>
+                </a>
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-list-alt"></i>
+                    <span>Selection Pending For Want</span>
+                </a>
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-ban"></i>
+                    <span>List Of Debarred Candidates</span>
+                </a>
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-users"></i>
+                    <span>List Of SC - ST - OBC Communities</span>
+                </a>
+                <a href="#" class="more-link-item">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Instruction To Candidates</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Contact info</h3>
+                <p><strong>Kerala Public Service Commission</strong></p>
+                <p>Thulasi Hills, Pattom Palace P.O.,<br>Thiruvananthapuram-695 004, Kerala</p>
+                <p>0471-2546400 | 0471-2546401 | 0471-2447201 | 0471-2446428 | 0471-2446438</p>
+                <p>kpsc.psc@kerala.gov.in</p>
+            </div>
+
+            <div class="footer-col footer-links">
+                <a href="#">Sitemap</a>
+                <a href="#">Screen Reader</a>
+                <a href="#">Terms and Condition</a>
+                <a href="#">Disclaimer</a>
+                <a href="#">Help</a>
+                <a href="#">Glossary</a>
+                <a href="#">Copyright</a>
+                <a href="#">Digital Personal Data Protection Policy/Privacy Policy</a>
+                <a href="#">Hyperlinking Policy</a>
+            </div>
+
+            <div class="footer-col footer-social">
+                <div class="fb-banner">
+                    <i class="fab fa-facebook-square"></i>
+                    <div>
+                        <span>Find us on:</span>
+                        <strong>facebook</strong>
+                    </div>
+                </div>
+                <a href="#" class="old-site-link">&gt; Visit Old Website</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Contents Owned, Maintained and Updated by Kerala Public Service Commission, State Governments of Kerala, India</p>
+            <p>Site designed and developed by C-DIT</p>
+        </div>
+    </footer>
+
+</body>
+</html>
